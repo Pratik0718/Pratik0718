@@ -1,6 +1,6 @@
 # 👋 Hey, I'm Pratik Khetmalis
 
-<h3 align="center">Machine Learning Engineer | AI Engineer | Data Analytics | Python | Generative AI</h3>
+<h3 align="center">AI/ML Engineer | Generative AI | Large Language Models | RAG | Python</h3>
 
 <p align="center">
   <a href="https://github.com/Pratik0718">
@@ -9,29 +9,30 @@
   <a href="https://www.linkedin.com/in/pk6959">
     <img src="https://img.shields.io/badge/LinkedIn-Pratik%20Khetmalis-blue?style=flat&logo=linkedin" alt="LinkedIn"/>
   </a>
+  <a href="mailto:khetmalisp3@gmail.com">
+    <img src="https://img.shields.io/badge/Email-khetmalisp3%40gmail.com-red?style=flat&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
 </p>
 
 ---
 
 ## 🚀 About Me
 
-💼 Machine Learning Engineer with **2+ years of experience in Data Analytics**.
+💼 AI/ML Engineer based in **Pune, India**, with **2+ years of professional experience in Data Analytics** and hands-on project experience building Python-based Machine Learning and Generative AI applications.
 
-I enjoy solving real-world business problems using Machine Learning, Data Analytics, Python, and AI technologies.
-
-My interests include building machine learning applications, predictive models, REST APIs, and LLM-powered applications using Retrieval-Augmented Generation (RAG).
+I enjoy solving real-world business problems with end-to-end ML workflows: data preprocessing, feature engineering, model optimization, explainability, experiment tracking, API development and deployment. I also build LLM-powered applications using Retrieval-Augmented Generation (RAG), embeddings and vector search.
 
 My work focuses on:
 
 - 🤖 Machine Learning & Predictive Modeling
-- 📊 Data Analytics, SQL & Exploratory Data Analysis
-- 🧹 Data Cleaning & Feature Engineering
 - 🧠 Generative AI & LLM Applications
 - 🔎 Retrieval-Augmented Generation (RAG)
-- ⚙️ REST API Development
+- 📊 Data Analytics, SQL & Exploratory Data Analysis
+- 🧹 Data Cleaning, Validation & Feature Engineering
+- ⚙️ REST API Development (FastAPI, Flask)
 - 🚀 ML Application Development & Deployment
 
-Currently exploring opportunities as a **Machine Learning Engineer, AI Engineer, or Data Analyst**.
+Currently exploring opportunities as an **AI/ML Engineer, Machine Learning Engineer, or Data Analyst**.
 
 ---
 
@@ -41,45 +42,68 @@ Currently exploring opportunities as a **Machine Learning Engineer, AI Engineer,
 
 ![Languages](https://skillicons.dev/icons?i=python,java,c,cpp,js,html,css)
 
-### 📊 Data Analytics & Machine Learning
-
-- Python, SQL, Pandas, NumPy
-- Scikit-learn, XGBoost, LightGBM
-- Matplotlib, Seaborn, Plotly
-- Data Preprocessing & Feature Engineering
-- Classification, Predictive Modeling & Model Evaluation
-- Hyperparameter Tuning & Cross-Validation
-- Explainable AI with SHAP
+- Python, SQL, JavaScript
 
 ### 🧠 Generative AI & LLM Applications
 
-- LangChain
-- Hugging Face
-- Large Language Models (LLMs)
+- Large Language Models (LLMs), Open-Source Language Models, LLM APIs
+- LangChain, Hugging Face
 - Retrieval-Augmented Generation (RAG)
-- Text Embeddings
-- Vector Search with FAISS
-- Prompt Templates & Output Parsers
+- Embeddings, Sentence Transformers
+- Vector Search & Semantic Retrieval with FAISS
+- Text Chunking, Prompt Engineering, Prompt Templates & Output Parsers
+
+### 🔥 Deep Learning
+
+- PyTorch
+- TensorFlow
+
+### 📊 Data Analytics & Machine Learning
+
+- Pandas, NumPy
+- Scikit-learn, XGBoost, LightGBM, CatBoost
+- Logistic Regression, Random Forest, Decision Trees, SVM, KNN
+- Matplotlib, Seaborn, Plotly
+- SQL: Joins, CTEs, Window Functions
+- Exploratory Data Analysis, Data Cleaning & Validation, Feature Engineering
+- Hyperparameter Tuning & Cross-Validation
+- Model Evaluation: ROC-AUC, Precision, Recall, F1-Score, Confusion Matrix
+- Explainable AI with SHAP
 
 ### 🚀 Deployment & Backend
 
-![Backend](https://skillicons.dev/icons?i=flask,nodejs,express)
+![Backend](https://skillicons.dev/icons?i=flask,nodejs,express,docker)
 
-- FastAPI
-- Flask
+- FastAPI, Flask
 - REST APIs
 - Streamlit
-- Joblib
-- MLflow
+- MLflow, Joblib
+- Docker
 
 ### ⚙️ Tools & Platforms
 
 ![Tools](https://skillicons.dev/icons?i=git,github,vscode)
 
-- Google Colab
 - Git & GitHub
 - VS Code
 - Jupyter Notebook
+- Google Colab
+
+---
+
+## 💼 Experience
+
+**Associate Software Engineer, Data Analytics** — Tech Mahindra | Pune, India | Mar 2024 – Mar 2026
+
+- Wrote optimized SQL queries (joins, CTEs, window functions, aggregations) to analyze business datasets.
+- Performed exploratory data analysis with Python, Pandas and NumPy to surface trends and support data-driven decisions.
+- Automated repetitive reporting with Python scripting and designed data validation workflows to improve data quality and accuracy.
+- Collaborated with business analysts and cross-functional teams in an Agile setup to turn business requirements into technical solutions.
+
+**Machine Learning Intern** — Prodigy InfoTech | Remote | Oct 2023 – Nov 2023
+
+- Built end-to-end preprocessing pipelines with Python and Scikit-learn, including cleaning, feature engineering and feature selection.
+- Developed classification and regression models and improved them through hyperparameter tuning and cross-validation.
 
 ---
 
@@ -95,9 +119,9 @@ An interactive chatbot that lets users ask questions about a YouTube video's tra
 - Splits transcript text into manageable chunks with overlapping context.
 - Generates text embeddings using Sentence Transformers.
 - Stores and retrieves relevant transcript chunks using FAISS.
-- Uses LangChain to connect retrieval, prompt construction, and LLM responses.
-- Provides an interactive interface built with Streamlit.
-- Uses Hugging Face models instead of OpenAI models.
+- Uses LangChain to connect retrieval, prompt construction and LLM responses.
+- Uses Hugging Face and open-source LLMs to generate context-aware answers grounded in the retrieved transcript.
+- Provides an interactive conversational interface built with Streamlit.
 
 **Tech Stack**
 
@@ -107,17 +131,16 @@ Python • Streamlit • LangChain • Hugging Face • Sentence Transformers �
 
 ### 🏦 Credit Risk Assessment System
 
-Machine Learning project to assess loan applicants' credit risk and predict the probability of default.
+An end-to-end machine learning system that assesses loan applicants' credit risk and predicts the probability of default.
 
 **Highlights**
 
-- Data Cleaning & Validation
-- Feature Engineering
-- Scikit-learn Pipeline
-- XGBoost & LightGBM
-- SHAP Explainability
-- MLflow Experiment Tracking
-- FastAPI Deployment
+- Automated preprocessing with Scikit-learn `ColumnTransformer` and pipelines
+- Engineered financial features such as Credit-to-Income and Annuity-to-Income ratios
+- XGBoost & LightGBM models tuned with `RandomizedSearchCV`
+- SHAP explainability for model interpretation
+- MLflow experiment tracking and model management
+- Predictions served through FastAPI
 
 **Tech Stack**
 
@@ -125,16 +148,16 @@ Python • Pandas • NumPy • Scikit-learn • XGBoost • LightGBM • SHAP �
 
 ### 📊 Customer Churn Prediction System
 
-Machine Learning application for predicting telecom customer churn.
+An end-to-end machine learning application for predicting telecom customer churn.
 
 **Highlights**
 
-- Data Preprocessing & Exploratory Data Analysis
-- Feature Engineering
-- Pipeline & ColumnTransformer
-- Multiple Machine Learning Models
-- GridSearchCV
-- Flask Deployment
+- Data preprocessing, EDA and feature engineering
+- Pipeline & `ColumnTransformer`
+- Compared multiple classification algorithms
+- Selected and tuned a Gradient Boosting model with `GridSearchCV`
+- Evaluated with ROC-AUC, precision, recall, F1-score and confusion matrix
+- Deployed predictions through a Flask web application
 
 **Tech Stack**
 
@@ -142,9 +165,15 @@ Python • Pandas • Scikit-learn • XGBoost • Flask • HTML • CSS • Jo
 
 ---
 
+## 🎓 Education
+
+**Bachelor of Engineering, Computer Engineering** — International Institute of Information Technology, Pune | CGPA: 8.2/10
+
+---
+
 ## 📜 Certifications
 
-🏆 Microsoft Certified: Azure AI Fundamentals
+🏆 Microsoft Certified: Azure AI Fundamentals (AI-900)
 
 🏆 Microsoft Certified: Azure AI Engineer Associate (AI-102)
 
@@ -158,7 +187,7 @@ Python • Pandas • Scikit-learn • XGBoost • Flask • HTML • CSS • Jo
 
 - Advanced Machine Learning
 - MLOps & Model Deployment
-- Deep Learning
+- Deep Learning (PyTorch, TensorFlow)
 - Generative AI & LLM Applications
 - RAG Pipelines
 - AI Agents
